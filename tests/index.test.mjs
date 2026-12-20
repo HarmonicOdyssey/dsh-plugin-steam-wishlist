@@ -103,6 +103,7 @@ test('profile, report and trends tools wire through to persisted workspace artif
     },
   }, {});
   assert.equal(saved.profile.isDefault, false);
+  assert.equal(saved.profile.skillsConfirmed, true);
   assert.equal(saved.profile.label, '独立开发者测试画像');
   assert.equal(saved.affectedWeeks, 0);
   assert.match(saved.summary, /资源画像已保存/);

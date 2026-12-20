@@ -78,6 +78,8 @@ dsh plugin --profile desktop add dsh-plugin-steam-wishlist
 
 技能键：`programming`、`design`、`writing`、`art2d`、`art3d`、`audio`、`marketing`。
 
+`skillsConfirmed` 是插件管理的状态字段，不需要手动填写。只有一次 `set` 同时提供全部 7 个技能键时才会标记为已确认；如果只填写了人数、时间、预算等已知事实，报告会继续明确警告“技能自评仍为示例占位”，不会把占位技能分当成真实个人匹配结论。
+
 可控品类 ID（固定的启发式分类法 `TAXONOMY_VERSION=1`）：
 
 | 品类 ID | 报告名称 | 小体量基线 | 人时基准 | 预算基准 |
@@ -128,8 +130,8 @@ dsh plugin --profile desktop add dsh-plugin-steam-wishlist
 `priorityScore = 35% × 需求分 + 40% × 小体量分 + 25% × 资源分`，按当周综合分排序。
 
 - **优先验证 `priority_validate`**：小体量分 ≥60 且资源分 ≥55。
-- **可考虑 `consider`**：小体量分 ≥45 且资源分 ≥45，但未达到优先线。
-- **热度高但当前资源不匹配 `watch_demand_not_fit`**：小体量分 ≥60，但资源分 <55。
+- **可考虑 `consider`**：小体量分 ≥45 且资源分 ≥45，但未同时达到两条优先线；包括“项目看起来适合小团队，但当前资源需补 1–2 块短板”的候选。
+- **热度高但当前资源不匹配 `watch_demand_not_fit`**：小体量分 ≥60，但资源分 <45，先放观察池。
 - **暂缓 `low_priority`**：其他；**回避 `avoid`**：位于 `avoidCategories`；**剔除 `exclude`**：DLC。
 
 ## 周度记录与文件

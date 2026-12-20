@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "isDefault": true,
+  "skillsConfirmed": false,
   "label": "初始基准画像（示例假设，请按你的真实资源修改）",
   "teamSize": 1,
   "hoursPerWeek": 20,

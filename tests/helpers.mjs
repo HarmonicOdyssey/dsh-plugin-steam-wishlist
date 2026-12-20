@@ -75,6 +75,7 @@ export function makeHtml(rows = makeRankingRows()) {
 export const fixedProfile = {
   schemaVersion: 1,
   isDefault: false,
+  skillsConfirmed: true,
   label: '测试画像',
   teamSize: 1,
   hoursPerWeek: 20,

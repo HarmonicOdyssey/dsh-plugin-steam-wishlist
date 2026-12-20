@@ -59,7 +59,7 @@ test('real 2026-W51 capture builds 100 ranked items with 97 standalone games', a
   assert.equal(snapshot.summary.excluded, 3);
   assert.equal(snapshot.summary.avoid, 0);
   assert.equal(snapshot.summary.priority, 10);
-  assert.equal(snapshot.summary.consider, 5);
+  assert.equal(snapshot.summary.consider, 6);
 });
 
 test('saving a week writes the snapshot, report, CSV, trend JSON and trend Markdown', async (t) => {
@@ -193,6 +193,7 @@ test('profile updates persist, re-screen recorded weeks and refresh reports', as
     preferredCategories: ['cozy_life_sim'],
   });
   assert.equal(changed.profile.isDefault, false);
+  assert.equal(changed.profile.skillsConfirmed, true);
   assert.equal(changed.profile.teamSize, 3);
   assert.equal(changed.reevaluated.snapshots.length, 1);
   const persisted = JSON.parse(await readFile(path.join(dataDir, 'profile.json'), 'utf8'));

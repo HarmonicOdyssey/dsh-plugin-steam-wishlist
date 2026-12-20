@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T03:34:03.660Z",
+  "generatedAt": "2026-12-20T03:43:32.783Z",
   "methodology": {
     "unit": "按 Asia/Shanghai 的 ISO 周记录，每周保留一份最新快照",
     "population": "SteamDB Most Wishlisted 页面前 100 条中的非 DLC 游戏；DLC 从品类份额中剔除。",
@@ -10,7 +10,7 @@
     {
       "week": "2026-W51",
       "capturedAt": "2026-12-20T03:23:36.316Z",
-      "profileFingerprint": "35c3648205c607a8",
+      "profileFingerprint": "510e7c76f0d95277",
       "totals": {
         "rankedProducts": 100,
         "eligibleGames": 97,
@@ -115,7 +115,7 @@
           "gainRatePct": 0.31,
           "avgRank": 82.7,
           "candidateCount": 1,
-          "priorityCount": 1
+          "priorityCount": 2
         },
         "horror_survival": {
           "id": "horror_survival",
@@ -274,7 +274,7 @@
         "totalGain7d": 389,
         "avgRank": 82.7,
         "candidateCount": 1,
-        "priorityCount": 1
+        "priorityCount": 2
       }
     ],
     "horror_survival": [

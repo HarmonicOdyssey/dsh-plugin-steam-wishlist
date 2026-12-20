@@ -8,3 +8,4 @@
 - Enriches products with public Steam Store `appdetails` metadata (no API key).
 - Added transparent 12-category taxonomy, small-team scope heuristic, resource-fit scoring, reports and CSV export.
 - Records one snapshot per ISO week and computes week-over-week category structure, interest proxies and screening deltas.
+- Tracks whether all seven skill self-ratings were confirmed; partial profiles keep a visible placeholder warning.

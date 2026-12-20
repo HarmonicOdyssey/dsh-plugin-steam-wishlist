@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CATEGORY_BY_ID, classifyCategory } from '../lib/categories.js';
-import { mergeProfile, normalizeProfile, profileFingerprint } from '../lib/profile.js';
+import { createDefaultProfile, mergeProfile, normalizeProfile, profileFingerprint } from '../lib/profile.js';
 import { annotateProduct, buildTrends, screenItems } from '../lib/screening.js';
 import { normalizeProduct } from '../lib/store.js';
 import { fixedProfile } from './helpers.mjs';
@@ -114,6 +114,9 @@ test('profiles validate controlled values and merge preserves omitted fields', (
   assert.equal(merged.isDefault, false);
   assert.notEqual(profileFingerprint(merged), profileFingerprint(fixedProfile));
   assert.equal(CATEGORY_BY_ID.cozy_life_sim.smallTeamBaseline, 72);
+  const knownFactsOnly = mergeProfile(createDefaultProfile(), { hoursPerWeek: 40, monthsAvailable: 3, budgetUsd: 1000 });
+  assert.equal(knownFactsOnly.skillsConfirmed, false, 'placeholder skills must not become confirmed just because other facts were set');
+  assert.match(knownFactsOnly.label, /我的资源画像/);
 });
 
 test('first-week trends contain a baseline and never fabricate a comparison', () => {

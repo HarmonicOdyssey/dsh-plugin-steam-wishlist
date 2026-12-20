@@ -47,7 +47,7 @@ function snapshotSummary(result) {
     `已保存 ${snapshot.week} 周快照（采集时间 ${snapshot.capturedAt}，Asia/Shanghai ISO 周）。`,
     `Top 100：非 DLC 游戏 ${snapshot.categoryStats.eligibleGames} 款，DLC/非独立游戏 ${snapshot.categoryStats.excludedDlcOrOther} 条已剔除；Steam 商店元数据 ${snapshot.quality.storeMetadataAvailable}/100 条可用。`,
     `筛选计数：优先验证 ${counts.priority}｜可考虑 ${counts.consider}｜热度高但资源暂不匹配 ${counts.watch}｜暂缓 ${counts.low}｜回避 ${counts.avoid}｜剔除 ${counts.excluded}。`,
-    `画像：${snapshot.screening.profile.label}${snapshot.screening.profile.isDefault ? '（仍是示例假设，请改为真实资源后再下结论）' : ''}。`,
+    `画像：${snapshot.screening.profile.label}${snapshot.screening.profile.isDefault ? '（仍是示例假设，请改为真实资源后再下结论）' : !snapshot.screening.profile.skillsConfirmed ? '（团队/时间/预算已记录，但技能自评仍为示例占位，排名不能当作个人匹配结论）' : ''}。`,
   ];
   if (priority.length > 0) {
     lines.push('优先验证：');
@@ -78,6 +78,8 @@ function reportSummary(result) {
   ];
   if (snapshot.screening.profile.isDefault) {
     lines.push('注意：当前使用初始示例画像（1 人、每周 20 小时、9 个月、$500、技能为占位假设）。它只验证流程；请先调用 steam_wishlist_profile 填入真实资源，再解读排名。');
+  } else if (!snapshot.screening.profile.skillsConfirmed) {
+    lines.push('注意：团队、时间与预算已记录；7 项技能自评仍是示例占位值，因此下面的资源分与排名只验证流程，不能当作你的真实匹配结论。补充技能后我会重算。');
   } else {
     lines.push(profileSummary(snapshot.screening.profile));
   }

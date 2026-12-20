@@ -51,7 +51,7 @@
     "access": "public"
   },
   "scripts": {
-    "test": "node --test --test-isolation=none",
+    "test": "node tests/run.mjs",
     "prepublishOnly": "npm test"
   }
 }
