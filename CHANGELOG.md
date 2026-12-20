@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-20
+
+- Maintenance release to exercise the GitHub Actions → npm Trusted Publishing (OIDC) update channel.
+- No runtime behavior changes from 1.0.0.
+
 ## 1.0.0 — 2026-12-20
 
 - First public release.

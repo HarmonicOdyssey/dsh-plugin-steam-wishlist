@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-steam-wishlist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SteamDB Most Wishlisted top-100 research radar with personal resource screening and weekly category trends for DeepSeek Harness.",
   "license": "MIT",
   "author": "HarmonicOdyssey",
