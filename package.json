@@ -1,0 +1,57 @@
+{
+  "name": "dsh-plugin-steam-wishlist",
+  "version": "1.0.0",
+  "description": "SteamDB Most Wishlisted top-100 research radar with personal resource screening and weekly category trends for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "HarmonicOdyssey",
+  "homepage": "https://github.com/HarmonicOdyssey/dsh-plugin-steam-wishlist#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarmonicOdyssey/dsh-plugin-steam-wishlist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HarmonicOdyssey/dsh-plugin-steam-wishlist/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "steam",
+    "steamdb",
+    "wishlist",
+    "market-research",
+    "indie-games"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "prepublishOnly": "npm test"
+  }
+}

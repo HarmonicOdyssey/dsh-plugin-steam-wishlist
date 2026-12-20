@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="wishlist-radar-ribbon" x1="12" y1="7" x2="20" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5CB72"/>
+      <stop offset="1" stop-color="#D98A38"/>
+    </linearGradient>
+  </defs>
+  <circle cx="15.5" cy="15" r="9.5" fill="none" stroke="#247A9A" stroke-width="2.8"/>
+  <path d="M22.7 22.2 L30.3 29.8" fill="none" stroke="#1A627F" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M11.7 8.5 Q11.7 7 13.2 7 H17.8 Q19.3 7 19.3 8.5 V22 L15.5 19.1 L11.7 22 Z" fill="url(#wishlist-radar-ribbon)" stroke="#9B5A21" stroke-width="0.7" stroke-linejoin="round"/>
+  <path d="M13.7 10.3 H17.3" fill="none" stroke="#FFE7AD" stroke-width="1.1" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T03:34:03.660Z",
+  "methodology": {
+    "unit": "按 Asia/Shanghai 的 ISO 周记录，每周保留一份最新快照",
+    "population": "SteamDB Most Wishlisted 页面前 100 条中的非 DLC 游戏；DLC 从品类份额中剔除。",
+    "trendBasis": "按启发式主品类聚合；款数与份额描述品类结构，关注者与 7 日新增关注描述公开兴趣代理，不是官方愿望单总数。"
+  },
+  "weeks": [
+    {
+      "week": "2026-W51",
+      "capturedAt": "2026-12-20T03:23:36.316Z",
+      "profileFingerprint": "35c3648205c607a8",
+      "totals": {
+        "rankedProducts": 100,
+        "eligibleGames": 97,
+        "excludedDlcOrOther": 3,
+        "followers": 6732159,
+        "gain7d": 150314
+      },
+      "categories": {
+        "puzzle_casual": {
+          "id": "puzzle_casual",
+          "label": "解谜 / 休闲",
+          "count": 0,
+          "sharePct": 0,
+          "totalFollowers": 0,
+          "medianFollowers": null,
+          "totalGain7d": 0,
+          "medianGain7d": null,
+          "gainRatePct": 0,
+          "avgRank": null,
+          "candidateCount": 0,
+          "priorityCount": 0
+        },
+        "cozy_life_sim": {
+          "id": "cozy_life_sim",
+          "label": "温馨生活 / 经营",
+          "count": 6,
+          "sharePct": 6.2,
+          "totalFollowers": 339375,
+          "medianFollowers": 42043,
+          "totalGain7d": 3388,
+          "medianGain7d": 384,
+          "gainRatePct": 1,
+          "avgRank": 45,
+          "candidateCount": 4,
+          "priorityCount": 4
+        },
+        "simulation_strategy": {
+          "id": "simulation_strategy",
+          "label": "模拟 / 策略",
+          "count": 9,
+          "sharePct": 9.3,
+          "totalFollowers": 531331,
+          "medianFollowers": 43854,
+          "totalGain7d": 1873,
+          "medianGain7d": 125,
+          "gainRatePct": 0.35,
+          "avgRank": 61.4,
+          "candidateCount": 3,
+          "priorityCount": 4
+        },
+        "narrative_adventure": {
+          "id": "narrative_adventure",
+          "label": "叙事 / 悬疑冒险",
+          "count": 1,
+          "sharePct": 1,
+          "totalFollowers": 22267,
+          "medianFollowers": 22267,
+          "totalGain7d": 75,
+          "medianGain7d": 75,
+          "gainRatePct": 0.34,
+          "avgRank": 85,
+          "candidateCount": 0,
+          "priorityCount": 0
+        },
+        "roguelike_arcade": {
+          "id": "roguelike_arcade",
+          "label": "肉鸽 / 动作街机",
+          "count": 4,
+          "sharePct": 4.1,
+          "totalFollowers": 253818,
+          "medianFollowers": 35708.5,
+          "totalGain7d": 343,
+          "medianGain7d": 89,
+          "gainRatePct": 0.14,
+          "avgRank": 87,
+          "candidateCount": 3,
+          "priorityCount": 3
+        },
+        "turn_based_rpg": {
+          "id": "turn_based_rpg",
+          "label": "回合制 / 剧情 RPG",
+          "count": 5,
+          "sharePct": 5.2,
+          "totalFollowers": 276810,
+          "medianFollowers": 61567,
+          "totalGain7d": 43327,
+          "medianGain7d": 544,
+          "gainRatePct": 15.65,
+          "avgRank": 30,
+          "candidateCount": 1,
+          "priorityCount": 0
+        },
+        "systems_sandbox": {
+          "id": "systems_sandbox",
+          "label": "系统沙盒 / 沉浸模拟",
+          "count": 3,
+          "sharePct": 3.1,
+          "totalFollowers": 123987,
+          "medianFollowers": 37592,
+          "totalGain7d": 389,
+          "medianGain7d": 79,
+          "gainRatePct": 0.31,
+          "avgRank": 82.7,
+          "candidateCount": 1,
+          "priorityCount": 1
+        },
+        "horror_survival": {
+          "id": "horror_survival",
+          "label": "恐怖 / 生存恐怖",
+          "count": 7,
+          "sharePct": 7.2,
+          "totalFollowers": 537289,
+          "medianFollowers": 74828,
+          "totalGain7d": 5965,
+          "medianGain7d": 910,
+          "gainRatePct": 1.11,
+          "avgRank": 36.4,
+          "candidateCount": 0,
+          "priorityCount": 3
+        },
+        "multiplayer_online": {
+          "id": "multiplayer_online",
+          "label": "多人联机 / 在线",
+          "count": 24,
+          "sharePct": 24.7,
+          "totalFollowers": 2236264,
+          "medianFollowers": 72315.5,
+          "totalGain7d": 35933,
+          "medianGain7d": 173.5,
+          "gainRatePct": 1.61,
+          "avgRank": 51.1,
+          "candidateCount": 0,
+          "priorityCount": 0
+        },
+        "sandbox_survival": {
+          "id": "sandbox_survival",
+          "label": "开放世界 / 生存建造",
+          "count": 13,
+          "sharePct": 13.4,
+          "totalFollowers": 963656,
+          "medianFollowers": 53444,
+          "totalGain7d": 8147,
+          "medianGain7d": 208,
+          "gainRatePct": 0.85,
+          "avgRank": 50.9,
+          "candidateCount": 0,
+          "priorityCount": 0
+        },
+        "action_adventure": {
+          "id": "action_adventure",
+          "label": "动作冒险 / 动作 RPG",
+          "count": 25,
+          "sharePct": 25.8,
+          "totalFollowers": 1447362,
+          "medianFollowers": 43398,
+          "totalGain7d": 50874,
+          "medianGain7d": 673,
+          "gainRatePct": 3.51,
+          "avgRank": 45.3,
+          "candidateCount": 0,
+          "priorityCount": 0
+        },
+        "other": {
+          "id": "other",
+          "label": "其他 / 待归类",
+          "count": 0,
+          "sharePct": 0,
+          "totalFollowers": 0,
+          "medianFollowers": null,
+          "totalGain7d": 0,
+          "medianGain7d": null,
+          "gainRatePct": 0,
+          "avgRank": null,
+          "candidateCount": 0,
+          "priorityCount": 0
+        }
+      }
+    }
+  ],
+  "latestWeek": "2026-W51",
+  "comparison": null,
+  "categorySeries": {
+    "puzzle_casual": [
+      {
+        "week": "2026-W51",
+        "count": 0,
+        "sharePct": 0,
+        "totalFollowers": 0,
+        "totalGain7d": 0,
+        "avgRank": null,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ],
+    "cozy_life_sim": [
+      {
+        "week": "2026-W51",
+        "count": 6,
+        "sharePct": 6.2,
+        "totalFollowers": 339375,
+        "totalGain7d": 3388,
+        "avgRank": 45,
+        "candidateCount": 4,
+        "priorityCount": 4
+      }
+    ],
+    "simulation_strategy": [
+      {
+        "week": "2026-W51",
+        "count": 9,
+        "sharePct": 9.3,
+        "totalFollowers": 531331,
+        "totalGain7d": 1873,
+        "avgRank": 61.4,
+        "candidateCount": 3,
+        "priorityCount": 4
+      }
+    ],
+    "narrative_adventure": [
+      {
+        "week": "2026-W51",
+        "count": 1,
+        "sharePct": 1,
+        "totalFollowers": 22267,
+        "totalGain7d": 75,
+        "avgRank": 85,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ],
+    "roguelike_arcade": [
+      {
+        "week": "2026-W51",
+        "count": 4,
+        "sharePct": 4.1,
+        "totalFollowers": 253818,
+        "totalGain7d": 343,
+        "avgRank": 87,
+        "candidateCount": 3,
+        "priorityCount": 3
+      }
+    ],
+    "turn_based_rpg": [
+      {
+        "week": "2026-W51",
+        "count": 5,
+        "sharePct": 5.2,
+        "totalFollowers": 276810,
+        "totalGain7d": 43327,
+        "avgRank": 30,
+        "candidateCount": 1,
+        "priorityCount": 0
+      }
+    ],
+    "systems_sandbox": [
+      {
+        "week": "2026-W51",
+        "count": 3,
+        "sharePct": 3.1,
+        "totalFollowers": 123987,
+        "totalGain7d": 389,
+        "avgRank": 82.7,
+        "candidateCount": 1,
+        "priorityCount": 1
+      }
+    ],
+    "horror_survival": [
+      {
+        "week": "2026-W51",
+        "count": 7,
+        "sharePct": 7.2,
+        "totalFollowers": 537289,
+        "totalGain7d": 5965,
+        "avgRank": 36.4,
+        "candidateCount": 0,
+        "priorityCount": 3
+      }
+    ],
+    "multiplayer_online": [
+      {
+        "week": "2026-W51",
+        "count": 24,
+        "sharePct": 24.7,
+        "totalFollowers": 2236264,
+        "totalGain7d": 35933,
+        "avgRank": 51.1,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ],
+    "sandbox_survival": [
+      {
+        "week": "2026-W51",
+        "count": 13,
+        "sharePct": 13.4,
+        "totalFollowers": 963656,
+        "totalGain7d": 8147,
+        "avgRank": 50.9,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ],
+    "action_adventure": [
+      {
+        "week": "2026-W51",
+        "count": 25,
+        "sharePct": 25.8,
+        "totalFollowers": 1447362,
+        "totalGain7d": 50874,
+        "avgRank": 45.3,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ],
+    "other": [
+      {
+        "week": "2026-W51",
+        "count": 0,
+        "sharePct": 0,
+        "totalFollowers": 0,
+        "totalGain7d": 0,
+        "avgRank": null,
+        "candidateCount": 0,
+        "priorityCount": 0
+      }
+    ]
+  }
+}

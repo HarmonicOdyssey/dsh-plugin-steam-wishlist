@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Steam 愿望单雷达",
+    "description": "采集 SteamDB Most Wishlisted 页面前 100 条，并用 Steam 官方商店公开元数据补全品类、开发商和发行商；按你保存的个人资源画像筛出适合一人或小团队验证的小体量机会，每周记录品类结构、关注者、7 日新增关注和筛选结果的变化。可让助手刷新本周数据、导入浏览器保存的页面、填写或更新资源画像、查看周报与趋势。注意：SteamDB 明确说明愿望单数量不公开，插件使用的是 Follows（关注者）和 7d Gain（7 日新增关注）代理，不是愿望单数、销量或真实流量；小体量判断也是待人工核实的启发式。SteamDB 有 Cloudflare 防护，直接访问被拦时不会绕过，可把真实浏览器保存的 HTML 交给导入工具。数据与报告写入工作区的 steam-wishlist-analysis；运行时只访问 steamdb.info 和 store.steampowered.com，不会上传你的资源画像。"
+  }
+}

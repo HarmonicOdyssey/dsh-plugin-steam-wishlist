@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Steam wishlist radar",
+    "description": "Collects the SteamDB Most Wishlisted top 100 and enriches it with public metadata from Steam's official store API. It screens small-team-feasible opportunities against your saved personal resource profile and records weekly category structure, followers, 7-day gains, and screening changes. Ask the assistant to refresh this week, import a browser-saved page, update your resource profile, or show the report and trends. Important: SteamDB states that wishlist counts are not public; this plugin uses Follows and 7d Gain as demand proxies, not wishlist counts, sales, or verified traffic. Small-team scope is a heuristic that needs manual validation. SteamDB is Cloudflare-protected; blocked direct access is never bypassed and browser-saved HTML can be imported instead. Data and reports stay in your workspace under steam-wishlist-analysis; runtime network access is limited to steamdb.info and store.steampowered.com, and your resource profile is not uploaded."
+  }
+}
