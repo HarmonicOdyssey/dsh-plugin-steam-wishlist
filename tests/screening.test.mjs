@@ -46,11 +46,14 @@ test('fixed taxonomy distinguishes cozy, simulation, horror, narrative and heavy
 
 test('normalizeProduct preserves observed public metrics and classifies DLC', () => {
   const row = { rank: 15, appId: 5006530, titleRaw: 'Songs of the Past DLC', priceText: '—', ratingText: '—', discountText: '', releaseText: 'Soon', follows: null, gain7d: null };
-  const dlc = normalizeProduct(row, { success: true, data: { type: 'dlc', name: 'Songs of the Past', developers: ['CD PROJEKT RED'], publishers: [], categories: [{ description: 'Downloadable Content' }], genres: [] } });
+  const dlc = normalizeProduct(row, { success: true, data: { type: 'dlc', name: 'Songs of the Past', developers: ['CD PROJEKT RED', null, '  '], publishers: [null, ''], categories: [{ description: 'Downloadable Content' }, null], genres: [null, { description: 'Action' }] } });
   assert.equal(dlc.isDlc, true);
   assert.equal(dlc.type, 'dlc');
   assert.equal(dlc.title, 'Songs of the Past');
   assert.equal(dlc.follows, null);
+  assert.deepEqual(dlc.developers, ['CD PROJEKT RED']);
+  assert.deepEqual(dlc.publishers, []);
+  assert.deepEqual(dlc.genres, ['Action']);
 
   const game = normalizeProduct(
     { rank: 64, appId: 1228610, titleRaw: 'KARLSON', priceText: '—', ratingText: '—', discountText: '', releaseText: 'Soon', follows: 163447, gain7d: 135 },
@@ -132,4 +135,11 @@ test('first-week trends contain a baseline and never fabricate a comparison', ()
   assert.equal(trends.weeks.length, 1);
   assert.equal(trends.comparison, null);
   assert.equal(trends.categorySeries.action_adventure[0].count, 1);
+  const later = { ...snapshot, week: '2026-W53', capturedAt: '2026-12-31T02:22:56.066Z' };
+  const gap = buildTrends([snapshot, later]);
+  assert.equal(gap.comparison.baselineWeek, '2026-W51');
+  assert.equal(gap.comparison.currentWeek, '2026-W53');
+  assert.equal(gap.comparison.spanDays, 11);
+  assert.equal(gap.comparison.spanWeeks, 2);
+  assert.equal(gap.comparison.consecutiveWeeks, false);
 });

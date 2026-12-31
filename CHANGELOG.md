@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 — 2026-12-31
+
+- Declare compatibility with DSH 0.4.0-rc.2 while retaining the 0.3.0-rc.4 range; the Host tool registration API used by this bundle is unchanged.
+- Tolerate null developer, publisher, genre or feature entries returned by Steam Store for DLC.
+- Label trend comparisons that span missing ISO weeks as cumulative cross-week changes instead of strict week-over-week changes.
+
 ## 1.0.1 — 2026-12-20
 
 - Maintenance release to exercise the GitHub Actions → npm Trusted Publishing (OIDC) update channel.

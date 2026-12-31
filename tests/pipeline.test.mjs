@@ -106,6 +106,8 @@ test('a second ISO week produces real week-over-week category and screening delt
   assert.ok(saved.trends.comparison);
   assert.equal(saved.trends.comparison.baselineWeek, '2026-W51');
   assert.equal(saved.trends.comparison.currentWeek, '2026-W52');
+  assert.equal(saved.trends.comparison.spanWeeks, 1);
+  assert.equal(saved.trends.comparison.consecutiveWeeks, true);
   assert.equal(saved.trends.comparison.deltas.action_adventure.countDelta, -1);
   assert.equal(saved.trends.comparison.deltas.puzzle_casual.countDelta, 1);
   assert.equal(saved.trends.comparison.deltas.puzzle_casual.shareDeltaPp, 1);

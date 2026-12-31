@@ -54,7 +54,7 @@ test('manifest, locales, patch and icon follow DSH bundle packaging rules', asyn
   assert.equal(pkg.name, 'dsh-plugin-steam-wishlist');
   assert.match(pkg.version, /^\d+\.\d+\.\d+$/);
   assert.equal(pkg.type, 'module');
-  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4');
+  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4 || ^0.4.0-rc.2');
   assert.equal(pkg.exports['.'], './index.js');
   assert.equal(pkg.exports['./icon'], './icon.svg');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
